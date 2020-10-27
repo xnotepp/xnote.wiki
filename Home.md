@@ -20,7 +20,7 @@ This section lists some issues gathered so far along with some comments or worka
   *Solution*: You have to add that column manually via a (left-)click on the rightmost icon in the column headers of the e-mail list (above the scrollbar).
 
 * *Question*: How can I get enable **message highlighting (message tags)** for e-mails with attached notes?  
-  *Solution*: Select the check box "Use tag?" in the XNote++ options dialogue: Tools → Add-ons → XNote++ → Options.
+  *Solution*: Select the check box "Use tag?" in the XNote++ options dialogue: Tools → Add-ons → XNote++ → Options. Currently, this needs a restart of TB in order to be applied.
 
 * *Question*: Could you **store the notes directly in the e-mail** so that the notes can be used across different computers when using IMAP?  
   *Possible workarounds*:
