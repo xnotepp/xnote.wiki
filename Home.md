@@ -64,6 +64,29 @@ This section lists some issues gathered so far along with some comments or worka
 
 The following link takes you to the [list of open known issues and feature requests](https://github.com/xnotepp/xnote/issues).
 
+# Contributors
+
+Below follows a list of people who contributed to XNote++ in one or the other way:
+
+## Developers
+
+* Klaus Büchner (active): since update for TB78 in 2020
+* [Lorenz Froihofer](https://www.froihofer.net/) (active): support for TB >= 3.0, since Dec. 2009
+* Pierre-André Galmes (inactive): TB2 port, until Apr. 2008
+* Hugo Smadja (inactive): seems to be the original developer
+
+## Translators
+
+* de: Lorenz Froihofer, Björn Milcke
+* en-US: Lorenz Froihofer, Björn Milcke
+* fr-FR: Armand Sanier
+* gl: Daniel Muñiz Fontoira (trasno.net) - inactive, new translator needed
+* it-IT: Gabriele Gamba, Julien Buratto - inactive, new translator needed
+* ja-JP: Ryuji Sugino - inactive, new translator needed
+* nl-NL: Bernhard Deeterink, Maarten van Vliet - inactive, new translator needed
+* pl-PL: Paweł Sikora - inactive, new translator needed
+* pt-BR: Walter \[tabax\] Tabacniks
+
 # Starting XNote/Thunderbird add-on development
 
 Unfortunately, we cannot provide too much guidance to you due to time constraints, but can give you some pointers to resources for Thunderbird add-on development:
