@@ -80,7 +80,7 @@ Below follows a list of people who contributed to XNote++ in one or the other wa
 * de: Lorenz Froihofer, Björn Milcke
 * en-US: Lorenz Froihofer, Björn Milcke
 * fr-FR: Armand Sanier
-* gl: Daniel Muñiz Fontoira (trasno.net) - inactive, new translator needed
+* gl: Daniel Muñiz Fontoira (trasno.net)
 * it-IT: Gabriele Gamba, Julien Buratto - inactive, new translator needed
 * ja-JP: Ryuji Sugino - inactive, new translator needed
 * nl-NL: Bernhard Deeterink, Maarten van Vliet - inactive, new translator needed
