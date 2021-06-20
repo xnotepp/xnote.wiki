@@ -19,6 +19,9 @@ This section lists some issues gathered so far along with some comments or worka
 * *Question*: I cannot see the **XNote column** with the icon indicating an attached note.  
   *Solution*: You have to add that column manually via a (left-)click on the rightmost icon in the column headers of the e-mail list (above the scrollbar).
 
+* *Question*: If I try to add XNote++ to Thunderbird, **it says that XNote requires unrestricted access** to Thunderbird and your computer. Why does XNote require such extensive permissions.  
+  *Answer*: I guess the reason why Thunderbird says that the add-on requires unrestricted access is that it has to use so called Web experiments to access Thunderbird internals that are not available through the Web extension API. There is no other way currently to get this done. The permissions on the add-ons page show what standard APIs are used. However, the source code is fully available here in GitHub so that you are free to review it in case of any doubts.
+
 * *Question*: How can I get enable **message highlighting (message tags)** for e-mails with attached notes?  
   *Solution*: Select the check box "Use tag?" in the XNote++ options dialogue: Tools → Add-ons → XNote++ → Options. Currently, this needs a restart of TB in order to be applied.
 
