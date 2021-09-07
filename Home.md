@@ -10,7 +10,6 @@ Testing with a clean/new Thunderbird profile: [Create a new profile](http://kb.m
 
 ## Contact points
 * **New issues**: should be [reported as a GitHub issue](https://github.com/xnotepp/xnote/issues)
-* **General questions**: can be directed towards xnote-users@googlegroups.com - archive: https://groups.google.com/g/xnote-users
 
 # FAQ, open issues, requested features
 
