@@ -73,7 +73,7 @@ Below follows a list of people who contributed to XNote++ in one or the other wa
 ## Developers
 
 * Klaus Büchner (active): since update for TB78 in 2020
-* [Lorenz Froihofer](https://www.froihofer.net/) (active): support for TB >= 3.0, since Dec. 2009
+* [Lorenz Froihofer](https://www.froihofer.net/) (inactive): support for TB >= 3.0 up to TB 78, Dec. 2009 - Sept. 2021
 * Pierre-André Galmes (inactive): TB2 port, until Apr. 2008
 * Hugo Smadja (inactive): seems to be the original developer
 
